@@ -1,0 +1,141 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: #fff7f8;
+    color: #543543;
+    line-height: 1.7;
+}
+
+header{
+    background-color: #fccbe7;
+    color: #543543;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+header h1{
+    margin: 0;
+    font-size: 32px;
+    letter-spacing: 2px;
+}
+
+header p{
+    margin-bottom: 0;
+    font-style: italic;
+}
+
+nav{
+    background-color: #543543;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 12px;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active{
+    background-color: #fff0f3;
+    color: #74942c;
+}
+
+main{
+    max-width: 950px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: #fff7f8;
+    border: 2px solid #e96aa9;
+    border-radius: 12px;
+}
+
+h2{
+    color: #e96aa9;
+    border-bottom: 2px solid #e96aa9;
+    padding-bottom: 8px;
+}
+
+h3{
+    color: #543543;
+}
+
+p{
+    margin-bottom: 18px;
+}
+
+img{
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    display: block;
+    margin: 15px auto;
+}
+
+.image-caption{
+    text-align: center;
+    font-style: italic;
+    color:#74942c;
+    font-size: 14px;
+}
+
+.gallery{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.gallery img{
+    width: 30%;
+    min-width: 180px;
+    object-fit: cover;
+}
+
+li{
+    margin-bottom: 8px;
+}
+
+footer{
+    background-color:#543543;
+    color: #fccbe7;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 23px;
+    }
+
+    nav {
+        gap: 4px;
+    }
+
+    nav a {
+        padding: 8px 10px;
+        font-size: 14px;
+    }
+
+    main {
+        margin: 15px;
+        padding: 18px;
+    }
+
+    .gallery img {
+        width: 100%;
+}
+}
+
